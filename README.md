@@ -2,4 +2,4 @@
 2. Enable **Developer mode**.
 3. Click **Load unpacked** and select this project’s `dist` folder.
 
-After rebuilding, click **Reload** on the extension. Refresh open tabs to inject the latest content script.
+After installing, click **Reload** on your X.com tab to see how many followers a user has on your timeline.
